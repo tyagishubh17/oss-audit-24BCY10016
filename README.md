@@ -1,8 +1,8 @@
 # THE OPEN SOURCE AUDIT- VLC MEDIA PLAYER
 
-**Course:** Open Source Software 
-**Student Name:** SHUBH TYAGI
-**Roll Number:** 24BCY10016  
+**Course:** Open Source Software <br>
+**Student Name:** SHUBH TYAGI    <br>
+**Roll Number:** 24BCY10016  <br> 
 **Chosen Software:** VLC Media Player  
 
 ---
