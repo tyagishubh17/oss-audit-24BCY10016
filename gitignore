@@ -1,0 +1,37 @@
+# Generated Manifesto Files (Script 5 output) 
+manifesto_*.txt
+
+# Log files (Script 4 test logs) 
+*.log
+test_logs/
+
+# OS junk files 
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+.directory
+
+# Editor and IDE folders 
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# Backup files
+*.bak
+*.orig
+*.tmp
+
+
+# Shell script test output
+*.out
+audit_output/
